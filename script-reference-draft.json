@@ -1,0 +1,317 @@
+{
+  "schema_version": "1.0",
+  "dataset": "MotionMark synthetic scripted motion",
+  "media_provenance": "Original procedural vector scenes; no recorded video or real people.",
+  "annotation_provenance": "Seed labels are intentionally imperfect scripted mock suggestions, not AI output. Script reference is deterministic. User edits are manual review.",
+  "scope": "Script-authored reference sample; all clips remain Draft. No human reviewer approval claimed.",
+  "exported_at": "2026-12-30T17:40:28.730Z",
+  "clips": [
+    {
+      "clip_id": "SYN-001",
+      "title": "Cube to tray",
+      "category": "Object manipulation",
+      "scene": "cube",
+      "duration_seconds": 8,
+      "review_status": "Draft",
+      "reviewer_checklist": {},
+      "open_flag": null,
+      "annotations": [
+        {
+          "segment_id": "seg-1",
+          "start_seconds": 0,
+          "end_seconds": 1,
+          "action": "Idle",
+          "actor": "Robotic gripper",
+          "object": "No object",
+          "location": "Above table",
+          "caption": "The open gripper stays still above the table.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-2",
+          "start_seconds": 1,
+          "end_seconds": 2.5,
+          "action": "Reach",
+          "actor": "Robotic gripper",
+          "object": "Blue cube",
+          "location": "Left work area",
+          "caption": "The open gripper moves toward the blue cube.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-3",
+          "start_seconds": 2.5,
+          "end_seconds": 3,
+          "action": "Grasp",
+          "actor": "Robotic gripper",
+          "object": "Blue cube",
+          "location": "Left work area",
+          "caption": "The gripper closes around the blue cube.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-4",
+          "start_seconds": 3,
+          "end_seconds": 5.5,
+          "action": "Transport",
+          "actor": "Robotic gripper",
+          "object": "Blue cube",
+          "location": "In motion",
+          "caption": "The gripper carries the blue cube toward the tray.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-5",
+          "start_seconds": 5.5,
+          "end_seconds": 6.5,
+          "action": "Place",
+          "actor": "Robotic gripper",
+          "object": "Blue cube",
+          "location": "Tray",
+          "caption": "The gripper lowers the blue cube onto the tray.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-6",
+          "start_seconds": 6.5,
+          "end_seconds": 7,
+          "action": "Release",
+          "actor": "Robotic gripper",
+          "object": "Blue cube",
+          "location": "Tray",
+          "caption": "The gripper opens and leaves the blue cube on the tray.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-7",
+          "start_seconds": 7,
+          "end_seconds": 8,
+          "action": "Idle",
+          "actor": "Robotic gripper",
+          "object": "No object",
+          "location": "Above table",
+          "caption": "The open gripper remains still above the tray.",
+          "provenance": "script_reference"
+        }
+      ],
+      "qa": {
+        "issues": [],
+        "coverage": 100,
+        "matched": 7,
+        "referenceCount": 7,
+        "structuralPass": true
+      },
+      "review_audit": [
+        {
+          "time": "2026-12-30T17:40:28.728Z",
+          "kind": "Script reference loaded",
+          "detail": {
+            "replacedSegments": 7,
+            "segments": 7
+          }
+        }
+      ]
+    },
+    {
+      "clip_id": "SYN-002",
+      "title": "Recover a missed grasp",
+      "category": "Failure & recovery",
+      "scene": "recovery",
+      "duration_seconds": 9,
+      "review_status": "Draft",
+      "reviewer_checklist": {},
+      "open_flag": null,
+      "annotations": [
+        {
+          "segment_id": "seg-1",
+          "start_seconds": 0,
+          "end_seconds": 1.5,
+          "action": "Reach",
+          "actor": "Robotic gripper",
+          "object": "Amber block",
+          "location": "Left work area",
+          "caption": "The open gripper approaches the amber block from above.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-2",
+          "start_seconds": 1.5,
+          "end_seconds": 2.5,
+          "action": "Failed grasp",
+          "actor": "Robotic gripper",
+          "object": "Amber block",
+          "location": "Left work area",
+          "caption": "The gripper closes beside the amber block; the block does not move.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-3",
+          "start_seconds": 2.5,
+          "end_seconds": 3.5,
+          "action": "Recovery",
+          "actor": "Robotic gripper",
+          "object": "Amber block",
+          "location": "Left work area",
+          "caption": "The gripper reopens and moves toward the amber block.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-4",
+          "start_seconds": 3.5,
+          "end_seconds": 4.5,
+          "action": "Grasp",
+          "actor": "Robotic gripper",
+          "object": "Amber block",
+          "location": "Left work area",
+          "caption": "The gripper closes around the amber block.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-5",
+          "start_seconds": 4.5,
+          "end_seconds": 6.5,
+          "action": "Transport",
+          "actor": "Robotic gripper",
+          "object": "Amber block",
+          "location": "In motion",
+          "caption": "The gripper lifts and carries the amber block toward the tray.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-6",
+          "start_seconds": 6.5,
+          "end_seconds": 7.5,
+          "action": "Place",
+          "actor": "Robotic gripper",
+          "object": "Amber block",
+          "location": "Tray",
+          "caption": "The gripper lowers the amber block onto the tray.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-7",
+          "start_seconds": 7.5,
+          "end_seconds": 8,
+          "action": "Release",
+          "actor": "Robotic gripper",
+          "object": "Amber block",
+          "location": "Tray",
+          "caption": "The gripper opens and releases the amber block.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-8",
+          "start_seconds": 8,
+          "end_seconds": 9,
+          "action": "Idle",
+          "actor": "Robotic gripper",
+          "object": "No object",
+          "location": "Above table",
+          "caption": "The open gripper remains still above the tray.",
+          "provenance": "script_reference"
+        }
+      ],
+      "qa": {
+        "issues": [],
+        "coverage": 100,
+        "matched": 8,
+        "referenceCount": 8,
+        "structuralPass": true
+      },
+      "review_audit": [
+        {
+          "time": "2026-12-30T17:40:28.728Z",
+          "kind": "Script reference loaded",
+          "detail": {
+            "replacedSegments": 8,
+            "segments": 8
+          }
+        }
+      ]
+    },
+    {
+      "clip_id": "SYN-003",
+      "title": "Open a sliding drawer",
+      "category": "Tool interaction",
+      "scene": "drawer",
+      "duration_seconds": 8,
+      "review_status": "Draft",
+      "reviewer_checklist": {},
+      "open_flag": null,
+      "annotations": [
+        {
+          "segment_id": "seg-1",
+          "start_seconds": 0,
+          "end_seconds": 1.5,
+          "action": "Reach",
+          "actor": "Robotic gripper",
+          "object": "Drawer handle",
+          "location": "Cabinet front",
+          "caption": "The open gripper moves toward the drawer handle.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-2",
+          "start_seconds": 1.5,
+          "end_seconds": 2.5,
+          "action": "Grasp",
+          "actor": "Robotic gripper",
+          "object": "Drawer handle",
+          "location": "Cabinet front",
+          "caption": "The gripper closes around the drawer handle.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-3",
+          "start_seconds": 2.5,
+          "end_seconds": 5.5,
+          "action": "Pull",
+          "actor": "Robotic gripper",
+          "object": "Drawer handle",
+          "location": "In motion",
+          "caption": "The gripper pulls the drawer handle toward the left and the drawer slides open.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-4",
+          "start_seconds": 5.5,
+          "end_seconds": 6.5,
+          "action": "Release",
+          "actor": "Robotic gripper",
+          "object": "Drawer handle",
+          "location": "Drawer front",
+          "caption": "The gripper opens at the drawer handle, leaving the drawer open.",
+          "provenance": "script_reference"
+        },
+        {
+          "segment_id": "seg-5",
+          "start_seconds": 6.5,
+          "end_seconds": 8,
+          "action": "Idle",
+          "actor": "Robotic gripper",
+          "object": "No object",
+          "location": "Above table",
+          "caption": "The open gripper remains still beside the drawer.",
+          "provenance": "script_reference"
+        }
+      ],
+      "qa": {
+        "issues": [],
+        "coverage": 100,
+        "matched": 5,
+        "referenceCount": 5,
+        "structuralPass": true
+      },
+      "review_audit": [
+        {
+          "time": "2026-12-30T17:40:28.728Z",
+          "kind": "Script reference loaded",
+          "detail": {
+            "replacedSegments": 5,
+            "segments": 5
+          }
+        }
+      ]
+    }
+  ]
+}

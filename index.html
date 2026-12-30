@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="MotionMark is an independent synthetic Vision-Language-Action portfolio annotation and quality-review workspace."><title>MotionMark · VLA Annotation Studio</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header class="header">
+  <div class="brand"><span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M5 25V7h5l6 11 6-11h5v18" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="25" r="2" fill="currentColor"/></svg></span><div><strong>MotionMark</strong><small>VLA ANNOTATION STUDIO</small></div></div>
+  <nav aria-label="Main navigation"><button class="nav active" data-view="studio" aria-current="page">Workspace</button><button class="nav" data-view="guidelines">Guidelines</button><button class="nav" data-view="export">Delivery</button></nav>
+  <div class="top-right"><span class="tag">SYNTHETIC DATASET</span><button class="button secondary" data-view="export">Export</button></div>
+</header>
+<div class="shell">
+<aside class="sidebar" aria-label="Clip queue">
+ <div class="side-head"><span class="eyebrow">CLIP QUEUE</span><span class="muted" id="queue-count"></span></div>
+ <div class="side-progress"><div><b id="approved-count"></b><span> approved</span></div><div class="progress-track"><div id="progress-fill"></div></div><small>Review the three original synthetic scenes.</small></div>
+ <div id="clip-list"></div>
+ <div class="side-bottom"><b>Practice mode</b><p>Seed captions are scripted mock suggestions with intentional errors. No live AI or stored video.</p><button class="text-button" data-view="guidelines">Annotation guidelines</button></div>
+</aside>
+<main id="main" class="main" tabindex="-1"></main></div>
+<footer class="footer">Independent AI-assisted portfolio prototype · Original vector motion, fictional data only · Not associated with CNTXT AI or any employer · Browser-local practice workspace.</footer>
+<dialog id="modal" aria-labelledby="modal-title"><div id="modal-body"></div></dialog>
+<div role="status" aria-live="polite" class="toast" id="toast" hidden></div>
+<script src="core.js"></script><script src="scene.js"></script><script src="app.js"></script>
+</body></html>
