@@ -1,6 +1,6 @@
 # MotionMark — Vision–Language–Action Annotation Studio
 
-An independent, AI-assisted portfolio prototype demonstrating temporal annotation and review of original synthetic motion scenes. The application is not associated with any employer and does not represent prior professional annotation experience.
+A portfolio prototype demonstrating temporal annotation and review of original synthetic motion scenes. The application is not associated with any employer and does not represent prior professional annotation experience.
 
 ## Run it
 
